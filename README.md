@@ -1,5 +1,5 @@
 <!-- GREETING START -->
-# What’s up? It’s Thursday, and I, Karim Elsharkawy, hope it’s treating you well! 🔥
+# Hi, I’m Karim Elsharkawy! Hope your Friday is going great! 😊
 <!-- GREETING END -->
 
 🚀 **Backend Engineer | Microservices Enthusiast | Pro Gamer**  
