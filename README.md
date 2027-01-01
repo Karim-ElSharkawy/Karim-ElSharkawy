@@ -1,5 +1,5 @@
 <!-- GREETING START -->
-# Happy Thursday! I’m Karim Elsharkawy, and I hope you have an amazing one! ☀️
+# It’s a wonderful Friday, and I, Karim Elsharkawy, am here to spread good vibes! 🧘
 <!-- GREETING END -->
 
 🚀 **Backend Engineer | Microservices Enthusiast | Pro Gamer**  
